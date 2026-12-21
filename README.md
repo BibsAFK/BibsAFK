@@ -12,7 +12,9 @@
 <h3>01 / ABOUT</h3>
 
 <p>
-A Computer Science graduate interested in cybersecurity, research, data analytics, and software development. I enjoy exploring different areas of technology, understanding how things work, and experimenting with ideas that catch my interest.
+CS grad interested in cybersecurity, research, data analytics, and software development. 
+  
+I enjoy exploring different areas of tech and experimenting with ideas.
 </p>
 
 <h3>02 / INTERESTS</h3>
