@@ -20,16 +20,17 @@ I enjoy exploring different areas of tech and experimenting with ideas.
 <h3>02 / INTERESTS</h3>
 
 <ul>
-<li>Software Development</li>
-<li>Data Analytics</li>
-<li>Cybersecurity</li>
-<li>Digital Forensics</li>
+  <li>Cybersecurity</li>
+  <li>Research & Development</li>
+  <li>Data Analytics</li>
+  <li>Software Development</li>
+  <li>Digital Forensics</li>
 </ul>
 
 <h3>03 / EXPLORING</h3>
 
 <p>
-Currently exploring different areas of technology, working on
+Currently exploring cybersecurity working on
 personal projects, and continuously learning through hands-on
 experimentation.
 </p>
