@@ -1,6 +1,6 @@
 # Hi, I'm Bibin 
 
-CSE graduate passionate about Data Analytics, Cybersecurity, Digital Forensics, and building practical software solutions.
+CSE graduate passionate about Cybersecurity, Data Analytics and building practical software solutions.
 I use this space to document projects, share what I'm building, and track my learning journey.
 
 ## Projects
