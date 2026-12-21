@@ -39,6 +39,7 @@ experimentation.
 <td width="50%" valign="top">
 
 
+
 <h3>04 / SELECTED PROJECTS</h3>
 
 <p>
@@ -60,20 +61,20 @@ Interactive web experience exploring Antimicrobial Resistance through gameplay a
 <br>
 
 <p>
-<strong>03. Coding Club Logo</strong><br>
-A logo design created using Python for a Coding Club competition at Amal Jyothi College of Engineering.
-<br>
-<a href="https://github.com/BibsAFK/Coding-Club-Logo">Explore project ↗</a>
-</p>
-
-<br>
-
-<p>
-<strong>04. Client Projects</strong><br>
+<strong>03. Client Projects</strong><br>
 Websites and digital solutions developed for real-world businesses.
 <br>
 <a href="https://github.com/BibsAFK/Client-Projects">Explore projects ↗</a>
 </p>
+
+<br><br>
+
+<p align="center">
+<a href="https://github.com/BibsAFK?tab=repositories">
+<strong>See all projects →</strong>
+</a>
+</p>
+
 
 </td>
 </tr>
