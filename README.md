@@ -9,7 +9,7 @@
 <tr>
 <td width="50%" valign="top">
 
-<h3>ABOUT</h3>
+<h3> -ABOUT</h3>
 
 <p>
 CS grad interested in cybersecurity, research, data analytics, and software development. 
@@ -17,7 +17,7 @@ CS grad interested in cybersecurity, research, data analytics, and software deve
 I enjoy exploring different areas of tech and experimenting with ideas.
 </p>
 
-<h3>INTERESTS</h3>
+<h3> -INTERESTS</h3>
 
 <ul>
   <li>Cybersecurity</li>
@@ -27,7 +27,7 @@ I enjoy exploring different areas of tech and experimenting with ideas.
   <li>Digital Forensics</li>
 </ul>
 
-<h3>EXPLORING</h3>
+<h3> -EXPLORING</h3>
 
 <p>
 Currently exploring cybersecurity working on
@@ -40,7 +40,7 @@ experimentation.
 
 
 
-<h3>SELECTED PROJECTS</h3>
+<h3> -PROJECTS</h3>
 
 <p>
 <strong>01. Retail Performance Intelligence</strong><br>
