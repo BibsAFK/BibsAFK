@@ -1,49 +1,65 @@
-# Hi, I'm Bibin 
+# Hey, I'm Bibin.
 
-CSE graduate passionate about Cybersecurity, Data Analytics and building practical software solutions.
-I use this space to document projects, share what I'm building, and track my learning journey.
+Computer Science graduate interested in technology, problem-solving, and building things that work.
 
-## Projects
+\<table> \<tr> \<td width="50%" valign="top">
 
-### Personal Projects
+\<h3>01 / ABOUT\</h3>
 
-* **Retail Performance Intelligence Platform** – End-to-end data analytics project that transforms nearly 10,000 retail transactions into actionable business insights using Python, SQL, SQLite, and Power BI.
+I'm Bibin, a Computer Science graduate who enjoys exploring technology, understanding how systems work, and building practical solutions.
 
-  * Features automated data processing, SQL analytics, KPI reporting, and a three-page interactive Power BI dashboard.
+\<h3>02 / INTERESTS\</h3>
 
-[View Project](https://github.com/BibsAFK/retail-analytics)
+- Software Development
+- Data Analytics
+- Cybersecurity
+- Digital Forensics
 
-* **AMR Quest** – Interactive educational web experience built to raise awareness about Antimicrobial Resistance (AMR). Developed as a companion project for AMR-X to help explain AMR concepts through visual interaction and simple gameplay.
-  
-[View AMR Quest](https://github.com/BibsAFK/AMRQuest)
+\<h3>03 / EXPLORING\</h3>
 
-* **Coding Club Logo** – Winning design from CODELOGO, a logo design competition conducted by the Coding Club of Amal Jyothi College of Engineering.
-  
-[View Logo](https://github.com/BibsAFK/Coding-Club-Logo)
+Currently exploring different areas of technology, working on personal projects, and continuously learning through hands-on experimentation.
 
-### Client Projects
+\</td>
+\<td width="50%" valign="top">
 
-I've worked on websites and systems for real businesses and clients.
+\<h3>04 / SELECTED PROJECTS\</h3>
 
-Source code and certain project details are not publicly available due to client ownership and privacy considerations.
+**01. Retail Performance Intelligence**
 
-[View Client Projects](https://github.com/BibsAFK/client-projects)
+Retail sales analytics project focused on business performance, customer behaviour, and actionable insights.
 
-## Currently Building
+\<a href="REPLACE_WITH_RETAIL_REPO_URL">Explore project ↗\</a>
 
-• Cybersecurity Projects
-• Data Analytics Portfolio
+\<br>\<br>
 
-## Learning
+**02. AMR-X**
 
-• Data Analytics
-• Power BI
-• SQL
-• Python for Data Analysis
-• Cybersecurity
-• Digital Forensics
-• Linux
+Machine learning based Antimicrobial Resistance Mapping System developed as a research project.
 
-## Find Me
+\<a href="REPLACE_WITH_AMRX_REPO_URL">Explore project ↗\</a>
 
-LinkedIn: 🔗 https://www.linkedin.com/in/bibin-k-biju/
+\<br>\<br>
+
+**03. AMR Quest**
+
+Interactive educational experience designed to explain antimicrobial resistance through visual interaction and gameplay.
+
+\<a href="REPLACE_WITH_AMR_QUEST_REPO_URL">Explore project ↗\</a>
+
+\<br>\<br>
+
+**04. Client Projects**
+
+Websites and digital solutions developed for real-world businesses.
+
+\<a href="REPLACE_WITH_CLIENT_PROJECTS_URL">Explore projects ↗\</a>
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+\<p align="center">
+&#x20; \<sub>BUILD · LEARN · EXPERIMENT · REPEAT\</sub>
+\</p>
