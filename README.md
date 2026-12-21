@@ -38,39 +38,41 @@ experimentation.
 </td>
 <td width="50%" valign="top">
 
+
 <h3>04 / SELECTED PROJECTS</h3>
 
 <p>
 <strong>01. Retail Performance Intelligence</strong><br>
-Retail sales analytics project focused on business performance,
-customer behaviour, and actionable insights.<br>
-<a href="REPLACE_WITH_RETAIL_REPO_URL">Explore project ↗</a>
+End-to-end retail data analytics using Python, SQL, SQLite, and Power BI.
+<br>
+<a href="https://github.com/BibsAFK/retail-analytics">Explore project ↗</a>
 </p>
 
 <br>
 
 <p>
-<strong>02. AMR-X</strong><br>
-Machine learning based Antimicrobial Resistance Mapping System
-developed as a research project.<br>
-<a href="REPLACE_WITH_AMRX_REPO_URL">Explore project ↗</a>
+<strong>02. AMR Quest</strong><br>
+Interactive web experience exploring Antimicrobial Resistance through gameplay and visual interaction.
+<br>
+<a href="https://github.com/BibsAFK/AMR-Quest">Explore project ↗</a>
 </p>
 
 <br>
 
 <p>
-<strong>03. AMR Quest</strong><br>
-Interactive educational experience designed to explain
-antimicrobial resistance through visual interaction and gameplay.<br>
-<a href="REPLACE_WITH_AMR_QUEST_REPO_URL">Explore project ↗</a>
+<strong>03. Coding Club Logo</strong><br>
+A logo design created using Python for a Coding Club competition at Amal Jyothi College of Engineering.
+<br>
+<a href="https://github.com/BibsAFK/Coding-Club-Logo">Explore project ↗</a>
 </p>
 
 <br>
 
 <p>
 <strong>04. Client Projects</strong><br>
-Websites and digital solutions developed for real-world businesses.<br>
-<a href="REPLACE_WITH_CLIENT_PROJECTS_URL">Explore projects ↗</a>
+Websites and digital solutions developed for real-world businesses.
+<br>
+<a href="https://github.com/BibsAFK/Client-Projects">Explore projects ↗</a>
 </p>
 
 </td>
