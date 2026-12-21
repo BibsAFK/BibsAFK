@@ -1,65 +1,83 @@
-# Hey, I'm Bibin.
 
-Computer Science graduate interested in technology, problem-solving, and building things that work.
+<h1 align="left">Hey, I'm Bibin.</h1>
 
-\<table> \<tr> \<td width="50%" valign="top">
+<p>
+  Computer Science graduate interested in technology, problem-solving,
+  and building things that work.
+</p>
 
-\<h3>01 / ABOUT\</h3>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-I'm Bibin, a Computer Science graduate who enjoys exploring technology, understanding how systems work, and building practical solutions.
+<h3>01 / ABOUT</h3>
 
-\<h3>02 / INTERESTS\</h3>
+<p>
+I'm a Computer Science graduate who enjoys exploring technology,
+understanding how systems work, and building practical solutions.
+</p>
 
-- Software Development
-- Data Analytics
-- Cybersecurity
-- Digital Forensics
+<h3>02 / INTERESTS</h3>
 
-\<h3>03 / EXPLORING\</h3>
+<ul>
+<li>Software Development</li>
+<li>Data Analytics</li>
+<li>Cybersecurity</li>
+<li>Digital Forensics</li>
+</ul>
 
-Currently exploring different areas of technology, working on personal projects, and continuously learning through hands-on experimentation.
+<h3>03 / EXPLORING</h3>
 
-\</td>
-\<td width="50%" valign="top">
+<p>
+Currently exploring different areas of technology, working on
+personal projects, and continuously learning through hands-on
+experimentation.
+</p>
 
-\<h3>04 / SELECTED PROJECTS\</h3>
+</td>
+<td width="50%" valign="top">
 
-**01. Retail Performance Intelligence**
+<h3>04 / SELECTED PROJECTS</h3>
 
-Retail sales analytics project focused on business performance, customer behaviour, and actionable insights.
+<p>
+<strong>01. Retail Performance Intelligence</strong><br>
+Retail sales analytics project focused on business performance,
+customer behaviour, and actionable insights.<br>
+<a href="REPLACE_WITH_RETAIL_REPO_URL">Explore project ↗</a>
+</p>
 
-\<a href="REPLACE_WITH_RETAIL_REPO_URL">Explore project ↗\</a>
+<br>
 
-\<br>\<br>
+<p>
+<strong>02. AMR-X</strong><br>
+Machine learning based Antimicrobial Resistance Mapping System
+developed as a research project.<br>
+<a href="REPLACE_WITH_AMRX_REPO_URL">Explore project ↗</a>
+</p>
 
-**02. AMR-X**
+<br>
 
-Machine learning based Antimicrobial Resistance Mapping System developed as a research project.
+<p>
+<strong>03. AMR Quest</strong><br>
+Interactive educational experience designed to explain
+antimicrobial resistance through visual interaction and gameplay.<br>
+<a href="REPLACE_WITH_AMR_QUEST_REPO_URL">Explore project ↗</a>
+</p>
 
-\<a href="REPLACE_WITH_AMRX_REPO_URL">Explore project ↗\</a>
+<br>
 
-\<br>\<br>
+<p>
+<strong>04. Client Projects</strong><br>
+Websites and digital solutions developed for real-world businesses.<br>
+<a href="REPLACE_WITH_CLIENT_PROJECTS_URL">Explore projects ↗</a>
+</p>
 
-**03. AMR Quest**
+</td>
+</tr>
+</table>
 
-Interactive educational experience designed to explain antimicrobial resistance through visual interaction and gameplay.
+<hr>
 
-\<a href="REPLACE_WITH_AMR_QUEST_REPO_URL">Explore project ↗\</a>
-
-\<br>\<br>
-
-**04. Client Projects**
-
-Websites and digital solutions developed for real-world businesses.
-
-\<a href="REPLACE_WITH_CLIENT_PROJECTS_URL">Explore projects ↗\</a>
-
-\</td>
-\</tr>
-\</table>
-
----
-
-\<p align="center">
-&#x20; \<sub>BUILD · LEARN · EXPERIMENT · REPEAT\</sub>
-\</p>
+<p align="center">
+<sub>BUILD · LEARN · EXPERIMENT · REPEAT</sub>
+</p>
