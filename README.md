@@ -2,8 +2,7 @@
 <h1 align="left">Hey, I'm Bibin.</h1>
 
 <p>
-  Computer Science graduate interested in technology, problem-solving,
-  and building things that work.
+  I enjoy researching, experimenting with new technologies, and building projects
 </p>
 
 <table>
