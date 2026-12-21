@@ -2,7 +2,7 @@
 <h1 align="left">Hey, I'm Bibin.</h1>
 
 <p>
-  I enjoy researching, experimenting with new technologies, and building projects
+  I enjoy researching, experimenting with new technologies, and building projects. 
 </p>
 
 <table>
@@ -12,8 +12,7 @@
 <h3>01 / ABOUT</h3>
 
 <p>
-I'm a Computer Science graduate who enjoys exploring technology,
-understanding how systems work, and building practical solutions.
+A Computer Science graduate interested in cybersecurity, research, data analytics, and software development. I enjoy exploring different areas of technology, understanding how things work, and experimenting with ideas that catch my interest.
 </p>
 
 <h3>02 / INTERESTS</h3>
